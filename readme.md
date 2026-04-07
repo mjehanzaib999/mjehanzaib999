@@ -51,6 +51,8 @@ Designed and developed multiple AI modules for a healthcare robot serving elderl
 
 `PyTorch` `TensorRT` `ROS` `NVIDIA Jetson` `Azure Kinect` `TFLite` `MediaPipe` `DeepStream`
 
+[Demo] (https://www.loom.com/share/326c8625dbab427cb9a0da4eb955e984)
+
 ---
 
 ### 📊 Real-Time Gait Analysis System
