@@ -71,7 +71,7 @@ Built an agentic system that ingests lease documents, interprets clauses with co
 
 ---
 
-### ⚙️ OptiML — Open-Source LLM Compression Framework
+### ⚙️ OptiML — Open-Source LLM Compression Framework [Open source]
 Led the design and development of an open-source LLM compression and fine-tuning framework with a unified interface abstracting multiple compression techniques. Integrated multi-hardware compatibility (NVIDIA, Intel), built CI/CD pipelines, and managed team sprints and releases.
 
 `Hugging Face` `AWS SageMaker JumpStart` `GitHub Actions` `CI/CD`
