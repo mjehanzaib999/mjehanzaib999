@@ -36,6 +36,7 @@ I've built multi-module healthcare robotics systems, designed agentic workflows 
 
 ```
 Agentic Automation    →  Multi-agent systems that plan, execute, and self-correct
+Document Intelligence →  Hybrid OCR + LLM extraction, cross-form reconciliation, tax automation
 Computer Vision       →  Pose estimation, gait analysis, action recognition, edge AI
 Medical AI            →  Histopathology segmentation, elderly care robotics, health monitoring
 LLM Applications      →  RAG pipelines, document intelligence, conversational AI
@@ -46,12 +47,19 @@ Edge Deployment       →  NVIDIA Jetson/Xavier, TensorRT, real-time inference
 
 ## Featured Work
 
+### 🧾 AI Tax Document Intelligence Platform — *currently building*
+Lead AI engineer on a multi-service platform that automates R&D tax credit studies end-to-end for a US tax advisory firm. Built hybrid OCR + LLM extraction lanes for tax forms (W-2, 1120, K-1s, general ledgers) with cross-form reconciliation, a deterministic multi-state tax credit calculation engine (exact-decimal money math, replay-verified to the cent), automated Excel workpaper filling, LangGraph-based contract analysis with branded PDF deliverables, and an event-driven automation engine orchestrating the full document lifecycle. Recent wins include cutting batch extraction from 51 to 7.4 minutes at 100% document coverage and adding per-call LLM cost telemetry across every extraction lane.
+
+`LangGraph` `AWS Textract` `OpenRouter` `FastAPI` `Celery` `PostgreSQL` `Neo4j` `React` `Docker`
+
+---
+
 ### 🤖 Healthcare Robotics — Elderly Care & Recovery Monitoring
 Designed and developed multiple AI modules for a healthcare robot serving elderly and post-surgery patients. Built the ADL (Activities of Daily Living) detection system, co-developed gait analysis tracking 15 clinical parameters, created an audio classification module for 9 health-critical sounds, and architected the data pipeline feeding structured patient models to physicians. All deployed on NVIDIA Xavier edge devices with real-time inference.
 
 `PyTorch` `TensorRT` `ROS` `NVIDIA Jetson` `Azure Kinect` `TFLite` `MediaPipe` `DeepStream`
 
-[Demo] (https://www.loom.com/share/326c8625dbab427cb9a0da4eb955e984)
+[Demo](https://www.loom.com/share/326c8625dbab427cb9a0da4eb955e984)
 
 ---
 
@@ -117,15 +125,6 @@ Developed a voice-based AI assistant with RAG, persistent memory, meeting schedu
 
 ---
 
-### 💰 Tax Optimization Assistant
-Built an agentic tax planning system using GPT-4.1 and LangGraph. The system analyzes tax scenarios, generates clarifying questions, produces multiple optimization strategies with simulated returns, and provides comparative analysis across strategies.
-
-`GPT-4.1` `LangGraph` `Streamlit` `Python`
-
-[Demo](https://www.loom.com/share/635fa15ee7dc43a3a2207c79c7e12837)
-
----
-
 ### 🛒 E-Commerce Multi-Agent Intelligence
 Built a multi-agent system that analyzes buyer-seller conversations to determine buyer intent, interests, and temporal behavior patterns. Enables intelligent matchmaking between buyers and sellers based on real-time conversation analysis.
 
@@ -159,14 +158,22 @@ Built a PoseC3D-based system to identify agitation-related physical behaviors in
 
 `PyTorch` `MMAction2` `MMPose` `MMDetection` `OpenCV` `Flask` `ROS`
 
-[Demo](https://www.loom.com/share/326c8625dbab427cb9a0da4eb955e984)
-
 ---
 
 ### 👤 Edge-Deployed Facial Recognition
 Deployed DeepFace for real-time facial recognition on NVIDIA Jetson Xavier edge devices. Maps patient activities to identities for individualized behavior tracking in elderly care environments.
 
 `DeepFace` `JetPack` `Jetson Xavier` `OpenCV` `TensorRT` `Flask` `ROS`
+
+---
+
+## GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=mjehanzaib999&show_icons=true&count_private=true&include_all_commits=true&theme=transparent" alt="GitHub stats" />
+
+</div>
 
 ---
 
