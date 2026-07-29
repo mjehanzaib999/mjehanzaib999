@@ -167,16 +167,6 @@ Deployed DeepFace for real-time facial recognition on NVIDIA Jetson Xavier edge 
 
 ---
 
-## GitHub Stats
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mjehanzaib999&theme=transparent" alt="GitHub stats" />
-
-</div>
-
----
-
 ## Tech Stack
 
 <div align="center">
