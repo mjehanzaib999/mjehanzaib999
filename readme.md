@@ -57,7 +57,7 @@ Five full-stack, AI-powered products I designed and built end-to-end — each **
 | **Real Estate Deal Analyzer** | AI-assisted investment deal underwriting | [analyzer.kognio.ai](https://analyzer.kognio.ai) | [repo →](https://github.com/mjehanzaib999/deal-analyzer) |
 | **Cure Health** | Unified digital-health platform (6 role dashboards) | [curehealth.kognio.ai](https://curehealth.kognio.ai) | [repo →](https://github.com/mjehanzaib999/curehealth) |
 
-*Each is FastAPI + React/Next.js + PostgreSQL, containerized and deployed on Railway with auto-deploy on push. Demo credentials are in each case-study repo.*
+*Each is FastAPI + React/Next.js + PostgreSQL, containerized and deployed on Railway with auto-deploy on push. The four apps with logins share one demo account — **`demo@kognio.ai` / `Demo1234!`** (Analyzer needs no login).*
 
 ---
 
