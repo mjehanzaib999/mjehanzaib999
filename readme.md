@@ -45,6 +45,22 @@ Edge Deployment       →  NVIDIA Jetson/Xavier, TensorRT, real-time inference
 
 ---
 
+## 🚀 Live Products — Try Them Yourself
+
+Five full-stack, AI-powered products I designed and built end-to-end — each **deployed live** with seeded demo data. Click in and use them:
+
+| Product | What it does | Live demo | Case study |
+|---|---|---|---|
+| **PropertyAI CRM** | AI tenant-comms & operations for property managers | [propertyai.kognio.ai](https://propertyai.kognio.ai) | [repo →](https://github.com/mjehanzaib999/propertyai-crm-demo) |
+| **MoveOps** | Lead-to-invoice automation for moving companies | [moveops.kognio.ai](https://moveops.kognio.ai) | [repo →](https://github.com/mjehanzaib999/moveops) |
+| **Commerce Intelligence** | Decision-ready analytics for Amazon-led brands | [commerce.kognio.ai](https://commerce.kognio.ai) | [repo →](https://github.com/mjehanzaib999/commerce-intelligence) |
+| **Real Estate Deal Analyzer** | AI-assisted investment deal underwriting | [analyzer.kognio.ai](https://analyzer.kognio.ai) | [repo →](https://github.com/mjehanzaib999/deal-analyzer) |
+| **Cure Health** | Unified digital-health platform (6 role dashboards) | [curehealth.kognio.ai](https://curehealth.kognio.ai) | [repo →](https://github.com/mjehanzaib999/curehealth) |
+
+*Each is FastAPI + React/Next.js + PostgreSQL, containerized and deployed on Railway with auto-deploy on push. Demo credentials are in each case-study repo.*
+
+---
+
 ## Featured Work
 
 ### 🧾 AI Tax Document Intelligence Platform — *currently building*
