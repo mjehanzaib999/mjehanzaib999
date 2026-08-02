@@ -16,7 +16,7 @@ Shipping production-grade AI systems across computer vision, agentic automation,
 
 ## About Me
 
-I'm a Senior ML Engineer with 5+ years of experience building end-to-end machine learning systems — from research through production. I specialize in medical AI, edge deployment, and agentic automation, and I've published novel deep learning architectures in top-tier journals while shipping real products that run on everything from NVIDIA Jetson edge devices to AWS and Azure cloud.
+I'm a Senior ML Engineer and Consultant with 5+ years of experience building end-to-end machine learning systems — from research through production. I specialize in medical AI, edge deployment, and agentic automation, and I've published novel deep learning architectures in top-tier journals while shipping real products that run on everything from NVIDIA Jetson edge devices to AWS and Azure cloud.
 
 I've built multi-module healthcare robotics systems, designed agentic workflows for financial auditing, developed open-source LLM compression tools, and created multi-modal AI chatbots — across 25+ production projects spanning HealthTech, FinTech, PropTech, RetailTech, EdTech, and AI Infrastructure.
 
