@@ -2,7 +2,7 @@
 
 # Muhammad Jehanzaib
 
-**Senior ML Engineer**
+**Senior ML Engineer and Consultant**
 
 Shipping production-grade AI systems across computer vision, agentic automation, and medical AI.
 
